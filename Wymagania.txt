@@ -1,0 +1,3 @@
+Logowanie do aplikacji
+Użytkownik to adres w poprawnym formacie xyz@gmail.com
+Hasło musi wymagać normy bezpieczeństwa i wygasa co 30 dni
